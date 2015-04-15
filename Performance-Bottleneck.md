@@ -1,4 +1,4 @@
-# GPU Platforms:
+## GPU Platforms
 ### Legion
 Specification | Value
 --------| --------
