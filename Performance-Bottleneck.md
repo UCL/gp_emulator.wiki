@@ -1,9 +1,5 @@
 # GPU Platforms:
-Current Available Devices:
-=======
-
-Legion
---------
+### Legion
 Specification | Value
 --------| --------
 Device | "Tesla M2070"
