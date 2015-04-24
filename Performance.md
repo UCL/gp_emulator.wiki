@@ -1,4 +1,4 @@
-# Profiling Results for GaussianProcess.predict() (1st)
+## Profiling Results for GaussianProcess.predict() (1st)
 matrix size|Call|Percentage (elapse time) | function 
 ---------|---------|--------| --------
 ||1|4.8     |a = dist.cdist ()
@@ -12,4 +12,7 @@ function|matrix size|computation costs
 --------|-----------|-----------------
 cdist   |(N,10),(250,10)|N*250*10
 em      |(N,250),(1)    |N*250
-matmul(dot)|
+matmul(dot)||
+aa   |(250),(N)|250*N
+c    |(250,N)(250,N)|250*N
+
