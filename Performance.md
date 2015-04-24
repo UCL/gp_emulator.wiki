@@ -10,7 +10,7 @@ matrix size|Call|Percentage (elapse time) | function
 
 function|matrix size|computation costs
 --------|-----------|-----------------
-cdist   |(N,10),(250,10)|N*250*10
+cdist   |(N,10),(250,10)| N*250*10
 em      |(N,250),(1)    |N*250
 matmul(dot)||
 aa   |(250),(N)|250*N
