@@ -21,8 +21,9 @@ c    |(250,N)(250,N)|250*N
 ## memory 
 problem size = N, parameter numbers P = 10 , M=250
 
-matrix size of 250*N: aa, a
-matrix size of 10*N:  testing, deriv
+matrix size of 250 * N: aa, a
+
+matrix size of 10 * N:  testing, deriv
 
 
 N | single | double
