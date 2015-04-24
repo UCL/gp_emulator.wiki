@@ -1,4 +1,4 @@
-# Profiling Results for GaussianProcess.predict()
+# Profiling Results for GaussianProcess.predict() (1st)
 matrix size|Call|Percentage (elapse time) | function 
 ---------|---------|--------| --------
 ||1|4.8     |a = dist.cdist ()
@@ -7,3 +7,9 @@ matrix size|Call|Percentage (elapse time) | function
 ||10|19.6    |aa = self.inputs[:,d].flatten()[None,:] - testing[:,d].flatten()[:,None]
 ||10|58.5    |c = a*aa.T
 ||10|2.0     |deriv[:, d] = expX[d]*np.dot(c.T, self.invQt)
+
+function|matrix size|computation costs
+--------|-----------|-----------------
+cdist   |(N,10),(250,10)|N*250*10
+em      |(N,250),(1)    |N*250
+matmul(dot)|
